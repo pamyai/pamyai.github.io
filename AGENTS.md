@@ -1,0 +1,1 @@
+I input my CV contents and choose a navy blue corporate theme. Let AI do the rest. 
