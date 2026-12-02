@@ -1,0 +1,1 @@
+# pamyai.github.io
