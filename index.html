@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="Napasorn Pam Yaibuates is an MBA candidate at Babson College focused on operations, supply chain, and data-driven transformation.">
+  <title>Napasorn Pam Yaibuates | Operations &amp; Supply Chain</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --navy-950: #071426;
+      --navy-900: #0a1b31;
+      --navy-800: #102640;
+      --navy-700: #193753;
+      --ink: #f3f6fb;
+      --muted: #a9b8cb;
+      --soft: #d3deeb;
+      --teal: #6ee7d2;
+      --blue: #8db9ff;
+      --line: rgba(195, 216, 240, .15);
+      --panel: rgba(16, 38, 64, .72);
+      --max-width: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 6rem;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 86% 9%, rgba(35, 91, 128, .22), transparent 34rem),
+        radial-gradient(ellipse at 5% 48%, rgba(26, 69, 97, .16), transparent 30rem),
+        var(--navy-950);
+      color: var(--ink);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--teal);
+      outline-offset: 4px;
+      border-radius: 2px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -4rem;
+      left: 1rem;
+      z-index: 10;
+      padding: .65rem 1rem;
+      background: var(--ink);
+      color: var(--navy-950);
+    }
+
+    .skip-link:focus {
+      top: 1rem;
+    }
+
+    .wrap {
+      width: min(var(--max-width), calc(100% - 3rem));
+      margin-inline: auto;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      border-bottom: 1px solid var(--line);
+      background: rgba(7, 20, 38, .9);
+      backdrop-filter: blur(14px);
+    }
+
+    .nav-row {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .brand {
+      color: var(--ink);
+      font-size: .95rem;
+      font-weight: 700;
+      letter-spacing: .03em;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .brand span {
+      color: var(--teal);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(1rem, 3vw, 2rem);
+    }
+
+    nav a {
+      color: var(--muted);
+      font-size: .88rem;
+      text-decoration: none;
+      transition: color .2s ease;
+    }
+
+    nav a:hover {
+      color: var(--teal);
+    }
+
+    nav .nav-contact {
+      padding: .55rem .9rem;
+      border: 1px solid rgba(110, 231, 210, .55);
+      border-radius: 4px;
+      color: var(--teal);
+    }
+
+    main {
+      overflow: hidden;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(250px, .65fr);
+      align-items: center;
+      gap: clamp(2.5rem, 7vw, 6rem);
+      min-height: 570px;
+      padding-block: 6rem 5.5rem;
+    }
+
+    .eyebrow,
+    .section-kicker {
+      color: var(--teal);
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: .65rem;
+      margin: 0 0 1.25rem;
+    }
+
+    .eyebrow::before {
+      width: 25px;
+      height: 1px;
+      background: var(--teal);
+      content: "";
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin-bottom: 1.25rem;
+      font-size: clamp(2.8rem, 6.7vw, 5.5rem);
+      font-weight: 650;
+      letter-spacing: -.065em;
+      line-height: 1.02;
+    }
+
+    h1 span {
+      color: var(--blue);
+    }
+
+    .hero-copy {
+      max-width: 650px;
+      margin-bottom: 2rem;
+      color: var(--soft);
+      font-size: clamp(1.05rem, 1.8vw, 1.24rem);
+      line-height: 1.8;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .85rem;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 46px;
+      align-items: center;
+      justify-content: center;
+      gap: .55rem;
+      padding: .65rem 1.05rem;
+      border: 1px solid transparent;
+      border-radius: 4px;
+      font-size: .91rem;
+      font-weight: 650;
+      text-decoration: none;
+      transition: background .2s ease, border-color .2s ease, transform .2s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+    }
+
+    .button-primary {
+      background: var(--teal);
+      color: var(--navy-950);
+    }
+
+    .button-primary:hover {
+      background: #98f4e4;
+    }
+
+    .button-secondary {
+      border-color: var(--line);
+      color: var(--ink);
+    }
+
+    .button-secondary:hover {
+      border-color: var(--blue);
+    }
+
+    .hero-card {
+      position: relative;
+      padding: 1.6rem;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: linear-gradient(145deg, rgba(20, 49, 77, .92), rgba(10, 27, 49, .85));
+      box-shadow: 0 24px 70px rgba(0, 0, 0, .2);
+    }
+
+    .hero-card::before {
+      position: absolute;
+      top: -1px;
+      left: 1.6rem;
+      width: 56px;
+      height: 2px;
+      background: var(--teal);
+      content: "";
+    }
+
+    .card-label {
+      margin-bottom: 1.2rem;
+      color: var(--muted);
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .metric {
+      padding-block: .95rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .metric:first-of-type {
+      border-top: 0;
+    }
+
+    .metric strong {
+      display: block;
+      color: var(--ink);
+      font-size: 1.75rem;
+      font-weight: 650;
+      letter-spacing: -.04em;
+      line-height: 1.2;
+    }
+
+    .metric span {
+      color: var(--muted);
+      font-size: .87rem;
+    }
+
+    .section {
+      padding-block: 5.5rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-heading {
+      max-width: 650px;
+      margin-bottom: 2.7rem;
+    }
+
+    .section-kicker {
+      margin-bottom: .65rem;
+    }
+
+    h2 {
+      margin-bottom: .7rem;
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 620;
+      letter-spacing: -.045em;
+      line-height: 1.15;
+    }
+
+    .section-intro {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 1.03rem;
+    }
+
+    .experience-list {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .experience-card {
+      display: grid;
+      grid-template-columns: minmax(180px, .75fr) minmax(0, 2fr);
+      gap: 2rem;
+      padding: 1.7rem 1.8rem;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: var(--panel);
+    }
+
+    .experience-meta {
+      padding-right: 1.3rem;
+      border-right: 1px solid var(--line);
+    }
+
+    .experience-meta h3,
+    .education-card h3,
+    .project-card h3 {
+      margin-bottom: .35rem;
+      font-size: 1.08rem;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .experience-meta p,
+    .education-card p,
+    .project-card p {
+      margin-bottom: .4rem;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .experience-meta .date {
+      margin-top: .75rem;
+      color: var(--teal);
+      font-size: .83rem;
+      font-weight: 600;
+    }
+
+    .role {
+      margin-bottom: .7rem;
+      color: var(--blue);
+      font-size: .9rem;
+      font-weight: 650;
+    }
+
+    .experience-details ul,
+    .project-card ul {
+      display: grid;
+      gap: .48rem;
+      margin: 0;
+      padding-left: 1.1rem;
+      color: var(--soft);
+      font-size: .91rem;
+    }
+
+    li::marker {
+      color: var(--teal);
+    }
+
+    .education-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .education-card,
+    .project-card,
+    .skills-card {
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: var(--panel);
+    }
+
+    .education-card {
+      min-height: 205px;
+      padding: 1.5rem;
+    }
+
+    .education-card .date,
+    .project-card .date {
+      display: block;
+      margin-bottom: 1rem;
+      color: var(--teal);
+      font-size: .8rem;
+      font-weight: 650;
+    }
+
+    .education-card .degree {
+      margin-top: .8rem;
+      color: var(--soft);
+      font-size: .89rem;
+    }
+
+    .project-card {
+      padding: 1.7rem 1.8rem;
+    }
+
+    .project-card-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: .5rem 1.5rem;
+      margin-bottom: .4rem;
+    }
+
+    .project-card ul {
+      margin-top: 1rem;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .skills-card {
+      padding: 1.5rem;
+    }
+
+    .skills-card h3 {
+      margin-bottom: .8rem;
+      color: var(--blue);
+      font-size: .88rem;
+      letter-spacing: .04em;
+    }
+
+    .skills-card p {
+      margin-bottom: 0;
+      color: var(--soft);
+      font-size: .9rem;
+    }
+
+    .contact-section {
+      padding-bottom: 6rem;
+    }
+
+    .contact-panel {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      padding: clamp(1.6rem, 5vw, 3rem);
+      border: 1px solid rgba(110, 231, 210, .25);
+      border-radius: 8px;
+      background: linear-gradient(120deg, rgba(19, 51, 77, .94), rgba(10, 27, 49, .9));
+    }
+
+    .contact-panel h2 {
+      margin-bottom: .55rem;
+      font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+    }
+
+    .contact-panel p {
+      margin-bottom: 0;
+      color: var(--muted);
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem;
+      flex-shrink: 0;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding-block: 1.35rem;
+      color: var(--muted);
+      font-size: .82rem;
+    }
+
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    @media (max-width: 800px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        min-height: auto;
+        padding-block: 5rem 4rem;
+      }
+
+      .hero-card {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0 1.2rem;
+      }
+
+      .card-label {
+        grid-column: 1 / -1;
+      }
+
+      .metric:nth-of-type(2) {
+        border-top: 0;
+      }
+
+      .experience-card {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+
+      .experience-meta {
+        padding: 0 0 .85rem;
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .education-grid,
+      .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .contact-panel {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .wrap {
+        width: min(var(--max-width), calc(100% - 2rem));
+      }
+
+      .nav-row {
+        min-height: 68px;
+        align-items: flex-start;
+        flex-direction: column;
+        justify-content: center;
+        gap: .45rem;
+        padding-block: .65rem;
+      }
+
+      nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: .5rem;
+      }
+
+      nav a {
+        font-size: .76rem;
+      }
+
+      nav .nav-contact {
+        padding: .28rem .5rem;
+      }
+
+      .hero {
+        padding-top: 4rem;
+      }
+
+      h1 {
+        font-size: clamp(2.65rem, 13vw, 4rem);
+      }
+
+      .hero-card {
+        padding: 1.2rem;
+      }
+
+      .metric strong {
+        font-size: 1.5rem;
+      }
+
+      .section {
+        padding-block: 4rem;
+      }
+
+      .experience-card,
+      .project-card {
+        padding: 1.3rem;
+      }
+
+      .education-grid,
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .education-card {
+        min-height: auto;
+      }
+
+      .contact-links {
+        width: 100%;
+      }
+
+      .contact-links .button {
+        flex: 1 1 auto;
+      }
+
+      .footer-row {
+        flex-direction: column;
+        gap: .25rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="#top" aria-label="Pam Yaibuates, home">PAM<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a class="nav-contact" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <section class="hero" id="top" aria-labelledby="intro-title">
+        <div>
+          <p class="eyebrow">MBA Candidate · Operations &amp; Analytics</p>
+          <h1 id="intro-title">Napasorn <span>Pam</span> Yaibuates</h1>
+          <p class="hero-copy">
+            I turn complex operational challenges into scalable, data-driven solutions.
+            An MBA candidate at Babson College with experience across supply chain,
+            e-commerce, and business transformation in the U.S. and Southeast Asia.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="mailto:nyaibuates1@babson.edu">Get in touch <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="https://www.linkedin.com/in/pamyaibuates" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Selected career impact">
+          <p class="card-label">Selected impact</p>
+          <div class="metric">
+            <strong>+32%</strong>
+            <span>site capacity enabled</span>
+          </div>
+          <div class="metric">
+            <strong>−8%</strong>
+            <span>labor cost per order</span>
+          </div>
+          <div class="metric">
+            <strong>3,000+</strong>
+            <span>digital B2B customers acquired</span>
+          </div>
+          <div class="metric">
+            <strong>$10M</strong>
+            <span>fresh-produce business scaled</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="section-kicker">Career</p>
+          <h2 id="experience-title">Experience built around impact</h2>
+          <p class="section-intro">Leading operational improvement, capacity planning, and cross-functional delivery across industries and markets.</p>
+        </div>
+
+        <div class="experience-list">
+          <article class="experience-card">
+            <div class="experience-meta">
+              <h3>Babson College</h3>
+              <p>Technology, Operations &amp; Information Management Division · Wellesley, MA</p>
+              <p class="date">October 2025 – Present</p>
+            </div>
+            <div class="experience-details">
+              <p class="role">Research Assistant</p>
+              <ul>
+                <li>Developed a STEM elective on digital twinning for complex logistics infrastructure, including airports, train stations, and automobiles.</li>
+                <li>Designed curriculum and cases, and developed simulation models for the course.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <div class="experience-meta">
+              <h3>Amazon</h3>
+              <p>Global e-commerce platform · Valley View, OH</p>
+              <p class="date">June 2026 – August 2026</p>
+            </div>
+            <div class="experience-details">
+              <p class="role">Pathway Operations Manager Intern</p>
+              <ul>
+                <li>Built a multi-year, multi-scenario outbound capacity plan spanning four process paths and three incoming automation systems.</li>
+                <li>Identified three process gaps and quantified throughput risks, enabling a 32% capacity increase.</li>
+                <li>Avoided an immediate $50K equipment purchase while improving productivity 35% and projecting $43K in monthly peak labor savings.</li>
+                <li>Coordinated implementation planning across Operations, Process Engineering, Learning, and Software teams.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <div class="experience-meta">
+              <h3>Shopee</h3>
+              <p>Southeast Asia e-commerce platform · Samutprakarn, Thailand</p>
+              <p class="date">June 2021 – June 2023</p>
+            </div>
+            <div class="experience-details">
+              <p class="role">Warehouse Project Manager</p>
+              <ul>
+                <li>Reduced labor cost per order by 8% and improved service levels through changes to inventory placement, put-away, replenishment, picking paths, and WMS configuration.</li>
+                <li>Enabled 16% order growth by designing operational solutions for specialized product lines, including perishables and appliances.</li>
+                <li>Developed a multi-year inventory capacity model with less than 10% forecast deviation, later replicated across Southeast Asian regions.</li>
+                <li>Increased cubic inventory capacity 20% and led a $1M warehouse development that enabled 50% more order capacity.</li>
+                <li>Led data-driven improvement programs and cross-functional teams of 7–15, presenting feasibility and performance updates to senior leadership.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <div class="experience-meta">
+              <h3>Charoen Pokphand Group</h3>
+              <p>Agriculture and food conglomerate · Bangkok, Thailand</p>
+              <p class="date">August 2018 – May 2021</p>
+            </div>
+            <div class="experience-details">
+              <p class="role">Business Development Project Manager</p>
+              <ul>
+                <li>Acquired 3,000+ digital B2B customers in three months by transforming food retail operations into e-commerce hubs.</li>
+                <li>Led a 20-person cross-functional team spanning go-to-market, platform development, supply chain redesign, and change adoption.</li>
+                <li>Enabled the network to handle a 500% order spike during COVID through location and density analysis for logistics hub expansion.</li>
+                <li>Launched a fresh-produce business line that was later scaled to $10M by the organization.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <div class="experience-meta">
+              <h3>Chulalongkorn University</h3>
+              <p>Faculty of Engineering · Bangkok, Thailand</p>
+              <p class="date">December 2017 – August 2018</p>
+            </div>
+            <div class="experience-details">
+              <p class="role">Project Reporting Analyst</p>
+              <ul>
+                <li>Consolidated progress reporting for a $22M automated warehouse build-out, including facilities, ASRS design, vendor selection, and construction oversight.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <div class="experience-meta">
+              <h3>Central Family Mart</h3>
+              <p>Convenience store chain · Bangkok, Thailand</p>
+              <p class="date">June 2017 – August 2017</p>
+            </div>
+            <div class="experience-details">
+              <p class="role">Commercial Project Analyst Intern</p>
+              <ul>
+                <li>Improved SKU placement and planogram design, boosting sales by 6% across seven stores.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <div class="experience-meta">
+              <h3>THANN</h3>
+              <p>Global skincare and spa chain · Bangkok, Thailand</p>
+              <p class="date">June 2016 – July 2016</p>
+            </div>
+            <div class="experience-details">
+              <p class="role">Logistics &amp; Marketing Intern</p>
+              <ul>
+                <li>Cut fulfillment lead time by more than 40% through inventory-location and picking-route redesign, deferring warehouse investment by 12 months.</li>
+                <li>Conducted market research and launch activation supporting expansion to more than 10 retail branches.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="education" aria-labelledby="education-title">
+        <div class="section-heading">
+          <p class="section-kicker">Education</p>
+          <h2 id="education-title">Learning across disciplines</h2>
+        </div>
+        <div class="education-grid">
+          <article class="education-card">
+            <span class="date">August 2025 – Expected May 2027</span>
+            <h3>Babson F.W. Olin Graduate School of Business</h3>
+            <p>Wellesley, Massachusetts, USA</p>
+            <p class="degree">MBA · Graduate Assistantship Scholarship<br>STEM: Business Analytics &amp; Machine Learning</p>
+          </article>
+          <article class="education-card">
+            <span class="date">September 2023 – January 2025</span>
+            <h3>Bayes Business School</h3>
+            <p>London, United Kingdom</p>
+            <p class="degree">MSc Real Estate</p>
+          </article>
+          <article class="education-card">
+            <span class="date">August 2014 – July 2018</span>
+            <h3>Chulalongkorn University</h3>
+            <p>Bangkok, Thailand</p>
+            <p class="degree">B.Eng. Industrial Engineering</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="section-kicker">Selected project</p>
+          <h2 id="projects-title">Strategy with a path to execution</h2>
+        </div>
+        <article class="project-card">
+          <div class="project-card-header">
+            <div>
+              <h3>Smartify · Babson Consulting Experience</h3>
+              <p>Strategy Consultant · Team of 5 · Wellesley, MA</p>
+            </div>
+            <span class="date">Spring 2026</span>
+          </div>
+          <ul>
+            <li>Led primary research across 22 field-site visits and 20 client interviews to diagnose a zero-organic-inbound gap in the advertising client growth funnel.</li>
+            <li>Recommended a referral program and SEO-driven content strategy projected to lower client acquisition cost by 60% and reduce lead-to-close time by 3–5x.</li>
+            <li>Presented a phased execution roadmap, KPI targets, and risk mitigation plan to client leadership.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="section-kicker">Toolkit</p>
+          <h2 id="skills-title">Skills &amp; recognition</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skills-card">
+            <h3>Analytics &amp; Systems</h3>
+            <p>SQL, C#, MS Excel analytics tools, Salesforce, SAP, Argus, Bloomberg, and warehouse management systems (WMS).</p>
+          </article>
+          <article class="skills-card">
+            <h3>Certification</h3>
+            <p>MITx MicroMasters® in Supply Chain Analytics, Massachusetts Institute of Technology · 100% final score.</p>
+          </article>
+          <article class="skills-card">
+            <h3>Awards</h3>
+            <p>Best Team Showcase, Global Student Engineering Conference (UCL, 2017); 2nd Runner-Up, Go Green in the City (Schneider Electric, 2017); finalist, UNDP social enterprise competition.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-panel">
+          <div>
+            <p class="section-kicker">Let’s connect</p>
+            <h2 id="contact-title">Have a challenge in mind?</h2>
+            <p>Reach out to talk about operations, supply chain, or analytics.</p>
+          </div>
+          <div class="contact-links">
+            <a class="button button-primary" href="mailto:nyaibuates1@babson.edu">Email Pam <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="https://www.linkedin.com/in/pamyaibuates" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span>Napasorn Pam Yaibuates · Boston, Massachusetts</span>
+      <span>Operations · Supply Chain · Analytics</span>
+    </div>
+  </footer>
+</body>
+</html>
